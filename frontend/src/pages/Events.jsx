@@ -141,7 +141,7 @@ const Events = () => {
         <div className="min-h-screen bg-gray-100">
         <div className="max-w-6xl mx-auto py-8 px-4">
             <div className="flex justify-between items-center mb-8">
-            <h1 className="text-3xl font-bold text-gray-800">Komunitas Events</h1>
+            <h1 className="text-3xl font-bold text-gray-800">Even Komunitas</h1>
             <button
                 onClick={() => setShowCreateForm(!showCreateForm)}
                 className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
