@@ -8,7 +8,7 @@ const Navbar = () => {
             Roblox Nexus
             </Link>
             <div className="space-x-4">
-            <Link to="/" className="text-white hover:text-gray-200">Beranda</Link>
+            <Link to="/" className="text-white hover:text-gray-200">Home</Link>
             <Link to="/forum" className="text-white hover:text-gray-200">Forum</Link>
             <Link to="/events" className="text-white hover:text-gray-200">Event</Link>
             <Link to="/developer" className="text-white hover:text-gray-200">Developer Hub</Link>
